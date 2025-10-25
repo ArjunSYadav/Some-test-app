@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shopify App Template - PHP
 
 This is a template for building a [Shopify app](https://shopify.dev/docs/apps/getting-started) using PHP and React. It contains the basics for building a Shopify app.
@@ -307,3 +308,7 @@ pnpm dev --tunnel-url https://randomly-generated-hostname.trycloudflare.com:3000
         -   [`useTranslation` hook](https://react.i18next.com/latest/usetranslation-hook)
         -   [`Trans` component usage with components array](https://react.i18next.com/latest/trans-component#alternative-usage-components-array)
     -   [i18n-ally VS Code extension](https://marketplace.visualstudio.com/items?itemName=Lokalise.i18n-ally)
+=======
+# Some-test-app
+This is shopify test app 
+>>>>>>> ed19f8050c5f531385b0fba5458c65a55147dff6
