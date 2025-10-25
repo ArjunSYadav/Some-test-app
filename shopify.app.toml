@@ -1,0 +1,23 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "89ffe8a3ea8e7f85760c194f2ed4010a"
+application_url = "https://8ced2511392b88.lhr.life"
+embedded = true
+name = "some-test-app"
+handle = "some-test-app-some"
+
+[webhooks]
+api_version = "2025-10"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products,read_products"
+
+[auth]
+redirect_urls = ["https://8ced2511392b88.lhr.life/auth/callback", "https://8ced2511392b88.lhr.life/auth/shopify/callback", "https://8ced2511392b88.lhr.life/api/auth/callback"]
+
+[pos]
+embedded = false
+
+[build]
+automatically_update_urls_on_dev = true
